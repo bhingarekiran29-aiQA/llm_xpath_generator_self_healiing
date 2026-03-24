@@ -14,7 +14,7 @@ Rules:
 - Avoid index-based XPath
 - Return ONLY JSON
 - JSON format:
-{{
-  "new_xpath": "<xpath>"
-}}
+      {{
+        "new_xpath": "<xpath>"
+      }}
 """

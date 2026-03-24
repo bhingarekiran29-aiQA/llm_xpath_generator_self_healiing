@@ -9,3 +9,5 @@ def test_visible_elements_xpath(driver):
     xpaths = page.capture_visible_xpaths()
 
     assert len(xpaths) > 10
+
+
